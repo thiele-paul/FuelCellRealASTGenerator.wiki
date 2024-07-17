@@ -1,1 +1,1 @@
-.
+Calculates tensile stresses on the membrane, compares them to a user-defined critical stress, and includes the load points in the optimized load profile if they are equal or higher.
