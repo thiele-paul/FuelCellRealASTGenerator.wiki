@@ -1,1 +1,1 @@
-.
+The Cycle Generator initializes the whole algorithm, executes sub-algorithms, and guides the user through the use of the program.
