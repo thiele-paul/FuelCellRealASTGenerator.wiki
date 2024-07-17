@@ -1,1 +1,1 @@
-The algorithm consists of 6 main functions  / sub-algorithms, namely the Cycle_Generator (), RH_Cycling (), High_Load (), OCV/Idling (), Voltage Cycling () and the Point_Connector_Function (). Each of these functions will now be explained in further detail. 
+The algorithm consists of 6 main functions  / sub-algorithms, namely the Cycle_Generator (), High_Load (), RH_Cycling (),  OCV/Idling (), Voltage Cycling () and the Point_Connector_Function (). Each of these functions will now be explained in further detail. 
