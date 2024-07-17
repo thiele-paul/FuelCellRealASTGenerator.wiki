@@ -1,1 +1,1 @@
-Determines if a load current is deemed degradation-inducing and will thus include it in the optimized load profile.
+The High Load Sub-Algorithm determines if a load current is deemed degradation-inducing and will thus include it in the optimized load profile.
