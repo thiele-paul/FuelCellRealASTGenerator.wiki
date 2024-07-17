@@ -1,1 +1,1 @@
-.
+Determines if a point is degradation-inducing by comparing a modeled FER(Fluoride emission rate) to a pre-defined critical FER and will thus include it in the optimized load profile.
