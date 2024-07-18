@@ -1,1 +1,14 @@
-The Cycle Generator initializes the whole algorithm, executes sub-algorithms, and guides the user through the use of the program.
+The Cycle Generator initializes the whole algorithm, executes sub-algorithms, and stores the resulting optimized driving cycle.
+This will be the only function you must call upon since all other sub-algorithms are executed automatically.
+
+An optimization can be started by calling on the function `Cycle_Generator(vehicle, cyclename, Parameters, savingFolder, cycle)`, where the input Parameters need to be declared as following:
+* vehicle - String: Define a generic name for your test, e.g. the name of the Stack or vehicle you want to have an AST for.
+* cycleName - String: Define the name of your unoptimized cycle file (filetype: .csv) This file should follow the scheme of the example file with a time step of 0.1s: 
+
+![image](https://github.com/user-attachments/assets/6df26ad4-0861-4d28-b0d6-99353a55a859)
+
+* Parameters - 1x1struct: Optional input for declaring threshold values at which certain load current points will be seen as degradation-inducing. If no input is given, example parameters will be used. If changed, name the parameters file according to the following scheme: Parameters_vehicle.mat
+* savingFolder - path: Optional saving folder if results should be stored in an extra sub-folder in the 'Results' folder
+* cycle - String: ?
+
+
