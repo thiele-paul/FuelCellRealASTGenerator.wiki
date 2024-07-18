@@ -11,4 +11,6 @@ An optimization can be started by calling on the function `Cycle_Generator(vehic
 * savingFolder - path: Optional saving folder if results should be stored in an extra sub-folder in the 'Results' folder
 * cycle - String: ?
 
+With all parameters set up correctly, the Cycle_Generator will execute the RH,HL,OCV and VC sub algorithms and output the optimized AST.
+
 
