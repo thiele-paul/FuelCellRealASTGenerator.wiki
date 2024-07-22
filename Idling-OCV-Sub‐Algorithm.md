@@ -1,4 +1,4 @@
-To identify critical OCV/idling operating conditions in the cycle, a semi-empirical model of the FER(fluoride emission rate) proposed by Chanders et al. (DOI:10.1016/j.ijhydene.2017.02.116) is used to compare the FER to a pre-defined critical FER.
+To identify critical OCV/idling operating conditions in the cycle, a semi-empirical model of the FER (fluoride emission rate) based on the following paper proposed by Chanders et al. (DOI:10.1016/j.ijhydene.2017.02.116) is used to compare the FER to a pre-defined critical FER:
 
 * Equation 3.8: ![image](https://github.com/user-attachments/assets/bbbdee70-f7a2-42ce-9199-123c3e828c84)
 
