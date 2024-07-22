@@ -1,8 +1,8 @@
-The RH cycling sub-algorithm is based on a research paper published by Lai et al. DOI: 10.1115/1.2971045
+The RH cycling sub-algorithm is based on the following research paper: Lai, Y., Mittelsteadt, C. K., Gittleman, C. S., and Dillard, D. A. (February 20, 2009). "Viscoelastic Stress Analysis of Constrained Proton Exchange Membranes Under Humidity Cycling." ASME. J. Fuel Cell Sci. Technol. May 2009; 6(2): 021002. https://doi.org/10.1115/1.2971045
 
-In Lai et al’s research paper, three distinct hydration rates (0.1, 0.2, 0.6) are considered. For each of these hydration rates, three different RH swings between a specific λmin and λmax = 12 are calculated, as can be seen in figure 13. 
+In Lai et al.’s research paper, three distinct hydration rates (0.1, 0.2, 0.6) are considered. For each of these hydration rates, three different RH swings between a specific λmin and λmax = 12 are calculated, as can be seen in figure 13 in Lai et al.'s paper. 
 
-By fitting the points found in fig.13 of Lai et al’s paper with polynomial functions, a polynomial fit of each of the three considered curves is established with which the tensile stresses in the membrane can be calculated.
+By fitting the points found in figure 13 of Lai et al’s paper with polynomial functions, a polynomial fit of each of the three considered curves is established with which the tensile stresses in the membrane can be calculated.
 
 * Equation 3.16: `Polynomial_0_1_12 = @(x)((Parameters.RH_Cycling.Fit_Curve_Polynomials.Fit_0_1_12(1,1))*(x).^2 +(Parameters.RH_Cycling.Fit_Curve_Polynomials.Fit_0_1_12(1,2))*(x) +(Parameters.RH_Cycling.Fit_Curve_Polynomials.Fit_0_1_12(1,3)));`
 
