@@ -1,7 +1,7 @@
 The Cycle Generator initializes the whole algorithm, executes sub-algorithms, and stores the resulting optimized driving cycle.
 This will be the only function you must call upon since all other sub-algorithms are executed automatically.
 
-An optimization can be started by calling on the function `Cycle_Generator(vehicle, cyclename, Parameters, savingFolder, cycle)`, where the input Parameters need to be declared as following:
+An optimization can be started by calling the function `Cycle_Generator(vehicle, cyclename, Parameters, savingFolder, cycle)`, where the input Parameters need to be declared as following:
 * vehicle - String: Define a generic name for your test, e.g. the name of the Stack or vehicle you want to have an AST for.
 * cycleName - String: Define the name of your unoptimized cycle file (filetype: .csv) This file should follow the scheme of the example file with a time step of 0.1s: 
 
