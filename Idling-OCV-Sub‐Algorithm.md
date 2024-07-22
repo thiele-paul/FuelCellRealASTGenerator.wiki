@@ -1,4 +1,4 @@
-To identify critical OCV/idling operating conditions in the cycle, a semi-empirical model of the FER (fluoride emission rate) based on the following paper is used to compare the FER to a pre-defined critical FER: Chandesris M., Vincent R., Guetaz L., Roch J.-S., Thoby D., Quinaud M. Membrane degradation in PEM fuel cells: From experimental results to semi-empirical degradation laws; International Journal of Hydrogen Energy; 42(12); 8139-8149; DOI: 10.1016/j.ijhydene.2017.02.116
+To identify critical OCV/idling operating conditions in the cycle, a semi-empirical model of the FER (fluoride emission rate) based on the following paper is used to compare the FER to a pre-defined critical FER: Chandesris, M., Vincent, R., Guetaz, L., Roch, J.-S., Thoby, D., Quinaud, M. (2017). "Membrane degradation in PEM fuel cells: From experimental results to semi-empirical degradation laws." International Journal of Hydrogen Energy; 42(12): 8139-8149. https://doi.org/10.1016/j.ijhydene.2017.02.116.
 
 
 * Equation 3.8: ![image](https://github.com/user-attachments/assets/bbbdee70-f7a2-42ce-9199-123c3e828c84)
