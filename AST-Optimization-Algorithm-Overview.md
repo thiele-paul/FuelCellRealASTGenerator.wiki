@@ -1,5 +1,5 @@
 The algorithm mainly consists of 6 functions and sub-algorithms:
-* Cycle_Generator (vehicle, cycleName, Parameters, savingFolder, cycle): Main function to execute the algorithm
+* Cycle_Generator (vehicle, cycleName): Main function to execute the algorithm
 * High_Load (ChosenCycleTable,Parameters): Sub-algorithm for high load occurrences in the driving cycle
 * OCV/Idling (ChosenCycleTable,Parameters): Sub-algorithm for OCV occurrences in the driving cycle
 * RH_Cycling (ChosenCycleTable,Parameters): Sub-algorithm for humidity cycling occurrences in the driving cycle
