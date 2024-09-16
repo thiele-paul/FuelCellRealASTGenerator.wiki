@@ -16,9 +16,9 @@ The algorithm now identifies all relevant VC periods and stores their indexes `L
 `% Get all points whose voltage values are higher than the minimum voltage, in order for point to be part of the UPL` \
 `isOverUPLEnd = Voltage_Vector > UPL_end_Value;` \
 `%Get all possible starts of UPL sequences (Voltage must be higher than Parameters.VC.UPL)` \
-`isFirstOverUPL = [isOverUPL;0] & ~[0;isOverUPL];` \ 
-`%Get all possible ends of UPL sequences (Voltage is for the first time lower than UPL_end_Value)` \ 
-`isLastOverUPL = ~[isOverUPLEnd;0] & [0;isOverUPLEnd];` \ 
+`isFirstOverUPL = [isOverUPL;0] & ~[0;isOverUPL];` \
+`%Get all possible ends of UPL sequences (Voltage is for the first time lower than UPL_end_Value)` \
+`isLastOverUPL = ~[isOverUPLEnd;0] & [0;isOverUPLEnd];` \
 `%Find all relevant indexes` \
 `idxFirstOverUPL = find(isFirstOverUPL);` \
 `idxLastOverUPL = find(isLastOverUPL)-1;` \
