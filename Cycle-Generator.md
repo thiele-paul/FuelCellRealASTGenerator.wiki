@@ -16,7 +16,8 @@ Define the input _cycleName_ as the name of your Excel sheet and store it in the
 * `VC` - Defines threshold value, constants and LPL,UPL time steps and tolerance.
 * `Fuel Cell` - Defines the active area and stochiometry of the cell.
 * `PCF` - Defines constants and values necessary for the point connector function
-* `Additional_Points` - Define your time step
+* `Additional_Points` - Define your time step \
+
 You also need to provide your individual polcurve file as exemplified in the polcurve_example and name it to the following scheme, matching your variable _vehicle_: Polcurve_vehicle.mat and store it in the input_parameters/polcurve subfolder.
 
 With all parameters set up correctly, the Cycle_Generator will execute the RH,HL,OCV and VC sub algorithms and output the optimized AST as a .csv in the Results subfolder.
